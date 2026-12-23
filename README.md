@@ -26,7 +26,7 @@ I enjoy building modern, responsive and user-friendly websites.
 - Create useful web applications.
 
 📫 Contact Me
-- GitHub: https://github.com/YOUR-USERNAME
-- Email: YOUR-EMAIL
+- GitHub: https://github.com/abdullahhbuilds
+- Email: abdullahbz8899@gmail.com
 ---
 ⭐ Thanks for visiting my profile!
